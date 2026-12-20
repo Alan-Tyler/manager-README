@@ -29,6 +29,18 @@ I value learning, and know that training up on a tech stack may not always be th
 
 I value your time and don’t want you to do any process that is neither beneficial to you nor required by law, policy, etc.
 
+Some key behaviours that I value:
+
+Participation and speaking up
+Engineering thrives on collaboration, and good engineers actively participate in discussions, challenge ideas constructively, and share insights across disciplines. Whether it’s a code review, architectural decision, incident post-mortem, or refining tickets, your voice matters. Proactively raising risks, concerns, or opportunities leads to better outcomes for technology and product.
+
+Progress over perfection 
+Striving for excellence is important, but perfectionism can be a blocker. Engineers should focus on delivering incremental value in an agile manner — shipping features iteratively, refining step by step, and improving over time.
+
+
+
+
+
 
 ## Servant Leadership
 Servant leadership is a leadership philosophy: Traditional leadership generally involves the exercise of control by one at the “top of the pyramid.” By comparison, the servant-leader puts the needs of others first and helps people develop and perform as highly as possible. Servant leadership turns the power pyramid upside down; instead of the people working to serve the leader, the leader exists to serve the people. When leaders shift their mindset and serve first, they unlock purpose and ingenuity in those around them, resulting in higher performance and engaged, fulfilled employees. I believe managers work *for* their direct reports.
