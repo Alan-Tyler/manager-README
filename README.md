@@ -31,15 +31,24 @@ I value your time and don’t want you to do any process that is neither benefic
 
 Some key behaviours that I value:
 
-Participation and speaking up
+Participation and speaking up: 
 Engineering thrives on collaboration, and good engineers actively participate in discussions, challenge ideas constructively, and share insights across disciplines. Whether it’s a code review, architectural decision, incident post-mortem, or refining tickets, your voice matters. Proactively raising risks, concerns, or opportunities leads to better outcomes for technology and product.
 
-Progress over perfection 
-Striving for excellence is important, but perfectionism can be a blocker. Engineers should focus on delivering incremental value in an agile manner — shipping features iteratively, refining step by step, and improving over time.
+Progress over perfection: 
+Striving for excellence is important, but perfectionism can be a blocker. Engineers should focus on delivering incremental value in an agile manner — shipping features iteratively, refining step by step, and improving over time
 
+Leading by example: 
+Demonstrate the values and behaviours that you want to see in others.
 
+Solution focused and adaptable:
+Problems arise daily, so engineers should focus on solutions, and be able to adapt quickly to changing circumstances, as well as being open to adopting new technologies and approaches when they provide a better path forward.
 
+Bias for action:
+Speed and momentum often matter more than perfection, especially in fast-moving situations. Recgonise when a descison is good enough to proceed and we can refine and course-correct later
 
+Continuous learning, continous improvement
+
+In-the-moment feedback and growth mindset: Treat challenges as useful friction, view mistakes as data for adjusting your approach, and use feedback to course-correct.
 
 
 ## Servant Leadership
